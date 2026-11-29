@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-28)
+## Unreleased (2026-11-29)
 
 <section class="features">
 
@@ -159,6 +159,9 @@
 
 <details>
 
+-   [`a11b7cf`](https://github.com/stdlib-js/stdlib/commit/a11b7cf86301559ec2e7490867756e2975820c7d) - **docs:** update examples [(#16967)](https://github.com/stdlib-js/stdlib/pull/16967) _(by stdlib-bot)_
+-   [`7414cd8`](https://github.com/stdlib-js/stdlib/commit/7414cd8eb359546ccd2c761c4683e06afda24a80) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/cgemv` [(#16935)](https://github.com/stdlib-js/stdlib/pull/16935) _(by Devansh Patel)_
+-   [`bf437fe`](https://github.com/stdlib-js/stdlib/commit/bf437fee3a98dbf33ecf0b5f38c84f4978467adb) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/dgemm` [(#16793)](https://github.com/stdlib-js/stdlib/pull/16793) _(by Aditya Kumar)_
 -   [`015cff0`](https://github.com/stdlib-js/stdlib/commit/015cff0282ee088335da3f72468a7898f7266a0a) - **docs:** update examples [(#16914)](https://github.com/stdlib-js/stdlib/pull/16914) _(by stdlib-bot)_
 -   [`df9642b`](https://github.com/stdlib-js/stdlib/commit/df9642b7e8b43742d2ece29272581aae9750c931) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/zscal` [(#16782)](https://github.com/stdlib-js/stdlib/pull/16782) _(by Chirag Anand, Athan Reines)_
 -   [`548ec92`](https://github.com/stdlib-js/stdlib/commit/548ec92342c05eb797689c77df55600e3e80fbaa) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/sscal` [(#16792)](https://github.com/stdlib-js/stdlib/pull/16792) _(by Aryan Sachin)_
