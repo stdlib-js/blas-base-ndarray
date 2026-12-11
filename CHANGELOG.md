@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-29)
+## Unreleased (2026-12-11)
 
 <section class="features">
 
@@ -159,6 +159,10 @@
 
 <details>
 
+-   [`a5f79a5`](https://github.com/stdlib-js/stdlib/commit/a5f79a502f7d8fa76b2c83523a18eba5ba0c7f66) - **docs:** update examples [(#17324)](https://github.com/stdlib-js/stdlib/pull/17324) _(by stdlib-bot)_
+-   [`5cf75e3`](https://github.com/stdlib-js/stdlib/commit/5cf75e3d6ebd90a807f75367a312cf2c25b8085a) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/dtrmv` [(#17197)](https://github.com/stdlib-js/stdlib/pull/17197) _(by Aryan Sachin, Athan Reines)_
+-   [`70f6240`](https://github.com/stdlib-js/stdlib/commit/70f6240c53de4e92cee530ee1977f2d87e7ff066) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/gaxpy` [(#17135)](https://github.com/stdlib-js/stdlib/pull/17135) _(by Debojit Dey)_
+-   [`d57775c`](https://github.com/stdlib-js/stdlib/commit/d57775ce96b35e33e12f337d9c1031c960700875) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/zaxpy` [(#17239)](https://github.com/stdlib-js/stdlib/pull/17239) _(by naman goyal)_
 -   [`a11b7cf`](https://github.com/stdlib-js/stdlib/commit/a11b7cf86301559ec2e7490867756e2975820c7d) - **docs:** update examples [(#16967)](https://github.com/stdlib-js/stdlib/pull/16967) _(by stdlib-bot)_
 -   [`7414cd8`](https://github.com/stdlib-js/stdlib/commit/7414cd8eb359546ccd2c761c4683e06afda24a80) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/cgemv` [(#16935)](https://github.com/stdlib-js/stdlib/pull/16935) _(by Devansh Patel)_
 -   [`bf437fe`](https://github.com/stdlib-js/stdlib/commit/bf437fee3a98dbf33ecf0b5f38c84f4978467adb) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/dgemm` [(#16793)](https://github.com/stdlib-js/stdlib/pull/16793) _(by Aditya Kumar)_
@@ -400,18 +404,20 @@
 
 ### Contributors
 
-A total of 10 people contributed to this release. Thank you to the following contributors:
+A total of 12 people contributed to this release. Thank you to the following contributors:
 
 -   Aditya Kumar
 -   Aryan Sachin
 -   Athan Reines
 -   Chirag Anand
+-   Debojit Dey
 -   Devansh Patel
 -   Gururaj Gurram
 -   Karan Anand
 -   Kartik
 -   Kaustubh Patange
 -   Philipp Burckhardt
+-   naman goyal
 
 </section>
 
