@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-11)
+## Unreleased (2026-12-12)
 
 <section class="features">
 
@@ -159,6 +159,8 @@
 
 <details>
 
+-   [`40b2f0e`](https://github.com/stdlib-js/stdlib/commit/40b2f0eb1b06b96766d7dff72aa118cf3bee5f1c) - **docs:** update examples [(#17389)](https://github.com/stdlib-js/stdlib/pull/17389) _(by stdlib-bot)_
+-   [`670829e`](https://github.com/stdlib-js/stdlib/commit/670829ed7daca26ed4d1b1aef0cc64fbc44450dd) - **docs:** use dedicated zero-dimensional tensor constructors in `blas/base/ndarray/dsyr2` [(#17163)](https://github.com/stdlib-js/stdlib/pull/17163) _(by Aryan Sachin, Athan Reines)_
 -   [`a5f79a5`](https://github.com/stdlib-js/stdlib/commit/a5f79a502f7d8fa76b2c83523a18eba5ba0c7f66) - **docs:** update examples [(#17324)](https://github.com/stdlib-js/stdlib/pull/17324) _(by stdlib-bot)_
 -   [`5cf75e3`](https://github.com/stdlib-js/stdlib/commit/5cf75e3d6ebd90a807f75367a312cf2c25b8085a) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/dtrmv` [(#17197)](https://github.com/stdlib-js/stdlib/pull/17197) _(by Aryan Sachin, Athan Reines)_
 -   [`70f6240`](https://github.com/stdlib-js/stdlib/commit/70f6240c53de4e92cee530ee1977f2d87e7ff066) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/gaxpy` [(#17135)](https://github.com/stdlib-js/stdlib/pull/17135) _(by Debojit Dey)_
