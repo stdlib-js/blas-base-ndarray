@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-16)
+## Unreleased (2026-12-17)
 
 <section class="features">
 
@@ -159,6 +159,11 @@
 
 <details>
 
+-   [`9f28e84`](https://github.com/stdlib-js/stdlib/commit/9f28e840cbe5e3b6799303cf908c7e6befe4ffcf) - **docs:** update example [(#17589)](https://github.com/stdlib-js/stdlib/pull/17589) _(by stdlib-bot)_
+-   [`ef4c6f5`](https://github.com/stdlib-js/stdlib/commit/ef4c6f53dba764a46be2bc58fd3cdd6a098c4cee) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/strsv` [(#17486)](https://github.com/stdlib-js/stdlib/pull/17486) _(by Atishay Jain)_
+-   [`ee0e27a`](https://github.com/stdlib-js/stdlib/commit/ee0e27ad9c5317e9128a041016d93b04ff91b0fe) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/dtrsv` [(#17482)](https://github.com/stdlib-js/stdlib/pull/17482) _(by Atishay Jain)_
+-   [`b6186e7`](https://github.com/stdlib-js/stdlib/commit/b6186e7c2135a559951c2897c2988a2b08807a26) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/strmv` [(#17449)](https://github.com/stdlib-js/stdlib/pull/17449) _(by Atishay Jain)_
+-   [`5b7119a`](https://github.com/stdlib-js/stdlib/commit/5b7119a7060a12e2c915bd7ad32de8da32908c68) - **docs:** use dedicated zero-dimensional tensor constructors in `blas/base/ndarray/ssymv` [(#17539)](https://github.com/stdlib-js/stdlib/pull/17539) _(by Atishay Jain)_
 -   [`ab16032`](https://github.com/stdlib-js/stdlib/commit/ab160327a838a5844fca50f472fb61d085366e2c) - **docs:** update examples [(#17555)](https://github.com/stdlib-js/stdlib/pull/17555) _(by stdlib-bot)_
 -   [`b0469d5`](https://github.com/stdlib-js/stdlib/commit/b0469d5e5862fe7a0d6ff09cc7b16e5b53889d96) - **docs:** use dedicated zero-dimensional tensor constructors in `blas/base/ndarray/sgemv` [(#17490)](https://github.com/stdlib-js/stdlib/pull/17490) _(by Atishay Jain)_
 -   [`10a1ca9`](https://github.com/stdlib-js/stdlib/commit/10a1ca9ffb40a72e853a9986227a8de13338c631) - **docs:** use `GenericTensor0D` in `blas/base/ndarray/gger` [(#17505)](https://github.com/stdlib-js/stdlib/pull/17505) _(by Divyansh joshi)_
