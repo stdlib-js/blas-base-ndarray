@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-17)
+## Unreleased (2026-12-18)
 
 <section class="features">
 
@@ -159,6 +159,9 @@
 
 <details>
 
+-   [`09db770`](https://github.com/stdlib-js/stdlib/commit/09db7705c93d55d715eb4b06c7bdb3410f6591fc) - **docs:** update examples [(#17623)](https://github.com/stdlib-js/stdlib/pull/17623) _(by stdlib-bot)_
+-   [`7fc9d0e`](https://github.com/stdlib-js/stdlib/commit/7fc9d0e8a12e8daf38bd70f92dcfac3795436213) - **docs:** use dedicated zero-dimensional tensor constructors in `blas/base/ndarray/ssyr2` [(#17595)](https://github.com/stdlib-js/stdlib/pull/17595) _(by Atishay Jain)_
+-   [`4242001`](https://github.com/stdlib-js/stdlib/commit/4242001a02ef0b0c2a34ab618a65490c3b4efddd) - **docs:** use dedicated zero-dimensional tensor constructors in `blas/base/ndarray/ssyr` [(#17566)](https://github.com/stdlib-js/stdlib/pull/17566) _(by Atishay Jain)_
 -   [`9f28e84`](https://github.com/stdlib-js/stdlib/commit/9f28e840cbe5e3b6799303cf908c7e6befe4ffcf) - **docs:** update example [(#17589)](https://github.com/stdlib-js/stdlib/pull/17589) _(by stdlib-bot)_
 -   [`ef4c6f5`](https://github.com/stdlib-js/stdlib/commit/ef4c6f53dba764a46be2bc58fd3cdd6a098c4cee) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/strsv` [(#17486)](https://github.com/stdlib-js/stdlib/pull/17486) _(by Atishay Jain)_
 -   [`ee0e27a`](https://github.com/stdlib-js/stdlib/commit/ee0e27ad9c5317e9128a041016d93b04ff91b0fe) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/dtrsv` [(#17482)](https://github.com/stdlib-js/stdlib/pull/17482) _(by Atishay Jain)_
