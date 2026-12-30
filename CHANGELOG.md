@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-23)
+## Unreleased (2026-12-30)
 
 <section class="features">
 
@@ -159,6 +159,7 @@
 
 <details>
 
+-   [`74573e2`](https://github.com/stdlib-js/stdlib/commit/74573e2d89b62533d86cbab7cc1821ba3b13246b) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`c61ac71`](https://github.com/stdlib-js/stdlib/commit/c61ac717523a0bb6657a56e49579c4dfaefc810f) - **docs:** update examples [(#17831)](https://github.com/stdlib-js/stdlib/pull/17831) _(by stdlib-bot)_
 -   [`efb6770`](https://github.com/stdlib-js/stdlib/commit/efb6770ae3546f4ebd35700912a441766e2f056f) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/ggemm` [(#17760)](https://github.com/stdlib-js/stdlib/pull/17760) _(by Shivam Kumar, Athan Reines)_
 -   [`3e23cbf`](https://github.com/stdlib-js/stdlib/commit/3e23cbf2bc763789fe5d071ef26e0c6909a1a7cb) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/base/ndarray/ggemv` [(#17759)](https://github.com/stdlib-js/stdlib/pull/17759) _(by Shivam Kumar, Athan Reines)_
